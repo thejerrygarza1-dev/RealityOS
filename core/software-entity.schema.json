@@ -1,0 +1,48 @@
+{
+  "title": "SoftwareEntity",
+  "type": "object",
+  "required": [
+    "id",
+    "kind",
+    "capabilities"
+  ],
+  "properties": {
+    "id": {
+      "type": "string"
+    },
+    "kind": {
+      "const": "SoftwareEntity"
+    },
+    "name": {
+      "type": "string"
+    },
+    "source": {
+      "type": "array"
+    },
+    "syntax": {
+      "type": "array"
+    },
+    "semantics": {
+      "type": "array"
+    },
+    "dependencies": {
+      "type": "array"
+    },
+    "runtimes": {
+      "type": "array"
+    },
+    "capabilities": {
+      "type": "array"
+    },
+    "artifacts": {
+      "type": "array"
+    },
+    "relations": {
+      "type": "array"
+    },
+    "provenance": {
+      "type": "array"
+    }
+  },
+  "additionalProperties": true
+}

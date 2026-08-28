@@ -1,0 +1,35 @@
+{
+  "id": "manifestation:realityos-repository-bootstrap",
+  "kind": "Manifestation",
+  "entity": "realityos:bootstrap",
+  "substrate": "repository",
+  "version": "0.2.0-bootstrap",
+  "files": [
+    ".gitignore",
+    "README.md",
+    "VERSION",
+    "core/manifestation.schema.json",
+    "core/realityos.schema.json",
+    "core/software-entity.schema.json",
+    "docs/architecture/provenance-loop.md",
+    "docs/architecture/reconstruction-loop.md",
+    "docs/architecture/software-as-entity.md",
+    "docs/architecture/substrate-independence.md",
+    "docs/core-principles.md",
+    "experiments/archetypes/README.md",
+    "experiments/archetypes/specimen.template.reality.json",
+    "generated/README.md",
+    "invariants/candidates.reality.json",
+    "pyproject.toml",
+    "software/adiff/adiff.reality.json",
+    "software/adiff/python/adiff.py",
+    "software/examples/generate_artifact.py",
+    "software/python/python.reality.json",
+    "software/runtime/runner.py"
+  ],
+  "principles": {
+    "cardinality": "emergent",
+    "substrate_defines_identity": false,
+    "generated_artifacts_reenter_graph": true
+  }
+}

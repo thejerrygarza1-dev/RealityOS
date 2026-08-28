@@ -1,0 +1,59 @@
+{
+  "title": "Manifestation",
+  "type": "object",
+  "required": [
+    "id",
+    "kind"
+  ],
+  "properties": {
+    "id": {
+      "type": "string"
+    },
+    "kind": {
+      "const": "Manifestation"
+    },
+    "entity": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "substrate": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "produced_by": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "implemented_by": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "executed_in": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "derived_from": {
+      "type": "array"
+    },
+    "representations": {
+      "type": "object"
+    },
+    "provenance": {
+      "type": "array"
+    },
+    "uncertainty": {
+      "type": "array"
+    }
+  },
+  "additionalProperties": true
+}

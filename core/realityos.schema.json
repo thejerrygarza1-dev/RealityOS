@@ -1,0 +1,41 @@
+{
+  "title": "RealityOS Core Object",
+  "type": "object",
+  "required": [
+    "id",
+    "kind"
+  ],
+  "properties": {
+    "id": {
+      "type": "string"
+    },
+    "kind": {
+      "type": "string"
+    },
+    "contexts": {
+      "type": "array"
+    },
+    "relations": {
+      "type": "array"
+    },
+    "states": {
+      "type": "array"
+    },
+    "transformations": {
+      "type": "array"
+    },
+    "manifestations": {
+      "type": "array"
+    },
+    "capabilities": {
+      "type": "array"
+    },
+    "provenance": {
+      "type": "array"
+    },
+    "uncertainty": {
+      "type": "array"
+    }
+  },
+  "additionalProperties": true
+}

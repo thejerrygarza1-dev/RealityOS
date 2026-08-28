@@ -1,0 +1,66 @@
+{
+  "kind": "InvariantRegistry",
+  "status": "experimental",
+  "candidates": [
+    {
+      "id": "invariant:identity-locus",
+      "status": "candidate"
+    },
+    {
+      "id": "invariant:contextual-field",
+      "status": "candidate"
+    },
+    {
+      "id": "invariant:relational-organization",
+      "status": "candidate"
+    },
+    {
+      "id": "invariant:coordinate-organization",
+      "status": "candidate"
+    },
+    {
+      "id": "invariant:semantic-anchor",
+      "status": "candidate"
+    },
+    {
+      "id": "invariant:nested-layers",
+      "status": "candidate"
+    },
+    {
+      "id": "invariant:distributed-radial-organization",
+      "status": "candidate"
+    },
+    {
+      "id": "invariant:nodes-connections",
+      "status": "candidate"
+    },
+    {
+      "id": "invariant:multi-correspondence",
+      "status": "candidate"
+    },
+    {
+      "id": "invariant:state-transformation",
+      "status": "candidate"
+    },
+    {
+      "id": "invariant:emergence",
+      "status": "candidate"
+    },
+    {
+      "id": "invariant:concrete-abstract-coupling",
+      "status": "candidate"
+    },
+    {
+      "id": "invariant:micro-macro-correspondence",
+      "status": "candidate"
+    },
+    {
+      "id": "invariant:manifestation-layering",
+      "status": "candidate"
+    },
+    {
+      "id": "invariant:relations-in-context-generate-structure",
+      "status": "deepest-candidate"
+    }
+  ]
+}

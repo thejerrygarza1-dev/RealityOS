@@ -1,0 +1,20 @@
+{
+  "id": "specimen:example",
+  "kind": "Manifestation",
+  "entity": null,
+  "source": null,
+  "provenance": [],
+  "observations": [],
+  "representations": {
+    "physical": [],
+    "visual": [],
+    "spatial": [],
+    "geometric": [],
+    "relational": [],
+    "semantic": [],
+    "archetypal": [],
+    "ecological": []
+  },
+  "unknowns": [],
+  "candidate_invariants": []
+}

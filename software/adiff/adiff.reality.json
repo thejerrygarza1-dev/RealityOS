@@ -1,0 +1,25 @@
+{
+  "id": "software:adiff",
+  "kind": "SoftwareEntity",
+  "name": "Abstraction Diff",
+  "capabilities": [
+    "compare-manifestations",
+    "abstract",
+    "discover-invariants",
+    "discover-counterexamples",
+    "identify-abstraction-boundaries"
+  ],
+  "runtimes": [
+    "software:python"
+  ],
+  "relations": [
+    {
+      "type": "implemented-by",
+      "target": "implementation:adiff:python"
+    },
+    {
+      "type": "produces",
+      "target": "manifestation:adiff-result"
+    }
+  ]
+}

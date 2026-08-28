@@ -1,0 +1,5 @@
+[project]
+name = "realityos-bootstrap"
+version = "0.2.0"
+description = "RealityOS SoftwareEntity / Manifestation / ADiff bootstrap"
+requires-python = ">=3.10"

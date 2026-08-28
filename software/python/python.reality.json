@@ -1,0 +1,33 @@
+{
+  "id": "software:python",
+  "kind": "SoftwareEntity",
+  "name": "Python",
+  "identity": {
+    "role": "runtime-capability-manifestation",
+    "is_realityos_identity": false
+  },
+  "capabilities": [
+    "execute-source",
+    "generate-artifact",
+    "transform-data",
+    "inspect-structures",
+    "serialize",
+    "reconstruct"
+  ],
+  "relations": [
+    {
+      "type": "can-implement",
+      "target": "capability:*"
+    },
+    {
+      "type": "can-produce",
+      "target": "manifestation:*"
+    }
+  ],
+  "artifacts": [],
+  "provenance": [
+    {
+      "assertion": "Python is an executable software entity, not the ontology of RealityOS."
+    }
+  ]
+}
